@@ -425,8 +425,8 @@ MonoBehaviour:
   startingDialogue: firstMeeting
   nextDialogue: 
   typingSpeed: 0.04
-  dialoguePanel: {fileID: 0}
   textColor: {r: 0.6792453, g: 0.096405104, b: 0, a: 1}
+  hoverColor: {r: 0, g: 0, b: 0, a: 0}
   dialogueData:
     tempName: Vendor
     characterName: Victor Spanof
@@ -3397,7 +3397,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8121985121802411140, guid: 40b5728c9a8fc364cbfbaadcdeb1af64, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 31.98
+      value: 31.71
       objectReference: {fileID: 0}
     - target: {fileID: 8121985121802411140, guid: 40b5728c9a8fc364cbfbaadcdeb1af64, type: 3}
       propertyPath: m_LocalPosition.z
