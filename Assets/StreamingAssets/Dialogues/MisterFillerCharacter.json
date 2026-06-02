@@ -1,0 +1,24 @@
+{
+  "tempName": "Unknown Entity",
+  "characterName": "Mister Filler",
+  "changeCharacterName": "secondVisit",
+  "dialogues": [
+    {
+      "dialogueKey": "firstMeeting",
+      "lines": [
+        "Oh shit! I thought you left. I got stuck in here a long time ago...",
+        "Look if you help me get out of there i'll give you the key to the breakroom..."
+      ],
+      "choices": [
+        {
+          "playerLine": "Yeah I guess",
+          "npcLine": "well you know! the quicker we do it the quicker the job is done!!"
+        },
+        {
+          "playerLine": "Sucks to work on christmas",
+          "npcLine": "Yeah it kinda sucks but hey at least we're together!!"
+        }
+      ]
+    }
+  ]
+}

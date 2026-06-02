@@ -1,0 +1,24 @@
+{
+  "tempName": "Mysterious Cat",
+  "characterName": "MC_Character",
+  "changeCharacterName": "whoAreYou",
+  "dialogues": [
+    {
+      "dialogueKey": "firstMeeting",
+      "lines": [
+        "WOW, I did not think i would ever get out of there!",
+        "Where did you come from stranger?"
+      ],
+      "choices": [
+        {
+          "playerLine": "Yeah I guess",
+          "npcLine": "well you know! the quicker we do it the quicker the job is done!!"
+        },
+        {
+          "playerLine": "Sucks to work on christmas",
+          "npcLine": "Yeah it kinda sucks but hey at least we're together!!"
+        }
+      ]
+    }
+  ]
+}

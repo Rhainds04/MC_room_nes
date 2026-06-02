@@ -1,0 +1,41 @@
+{
+  "tempName": "Pete",
+  "characterName": "Pete",
+  "changeCharacterName": "secondVisit",
+  "dialogues": [
+    {
+      "dialogueKey": "firstMeeting",
+      "lines": [
+        "Hey Johnny what's up man! You're ready for tonight?"
+      ],
+      "hasChoices": true,
+      "choices": [
+        {
+          "playerLine": "Yeah I guess...",
+          "npcLine": "well you know! the quicker we do it the quicker we all get home!!"
+        },
+        {
+          "playerLine": "Sucks to work on christmas",
+          "npcLine": "Yeah it kinda sucks but hey at least we're together!!"
+        }
+      ]
+    },
+    {
+      "dialogueKey": "secondVisit",
+      "lines": [
+        "Before we start don't forget to punch in!"
+      ],
+      "hasChoices": false,
+      "choices": [
+        {
+          "playerLine": "null",
+          "npcLine": "null"
+        },
+        {
+          "playerLine": "null",
+          "npcLine": "null"
+        }
+      ]
+    }
+  ]
+}
