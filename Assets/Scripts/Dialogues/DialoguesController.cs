@@ -64,6 +64,8 @@ public class DialoguesController : MonoBehaviour
     [SerializeField] private float maxPitch = 3f;
     [SerializeField] private bool makePredictable;
 
+    public event System.Action OnDialogueEnded;
+
     void Start()
     {
         LoadDialogues();
@@ -234,8 +236,11 @@ public class DialoguesController : MonoBehaviour
         }
 
         DialogueUI.Instance.dialogueText.text = currentDialogue[currentLineIndex];
-        DialogueUI.Instance.choice1Text.text = currentChoices[0].playerLine;
-        DialogueUI.Instance.choice2Text.text = currentChoices[1].playerLine;
+        if (hasChoices)
+        {
+            DialogueUI.Instance.choice1Text.text = currentChoices[0].playerLine;
+            DialogueUI.Instance.choice2Text.text = currentChoices[1].playerLine;
+        }
 
         isTyping = false;
     }
@@ -269,6 +274,8 @@ public class DialoguesController : MonoBehaviour
         DialogueUI.Instance.OnChoiceClicked = null;
 
         interactable.canInteract = true;
+
+        OnDialogueEnded?.Invoke();
 
     }
 

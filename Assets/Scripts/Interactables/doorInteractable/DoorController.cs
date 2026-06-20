@@ -25,11 +25,14 @@ public class DoorController : MonoBehaviour, IInteractable
     [Header("Elevator Door Setup")]
     [SerializeField] private bool isElevatorDoor = false;
 
-
     [Header("Door Sounds")]
     private AudioSource audioSource;
     [SerializeField] private bool scarySoundOnFirstOpening = false;
     [SerializeField] private AudioClip doorOpen, doorClose, doorLocked;
+
+    [Header("Auto close")]
+    [SerializeField] private bool autoClose = false;
+    [SerializeField] private float autoCloseDelay = 3f;
 
 
     private void Start()

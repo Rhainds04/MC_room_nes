@@ -87,7 +87,6 @@ public class InventoryManager : MonoBehaviour
         if (!registeredCollectables[itemName].Contains(collectable))
         {
             registeredCollectables[itemName].Add(collectable);
-            Debug.Log($"Registered {itemName} - Total instances: {registeredCollectables[itemName].Count}");
         }
     }
 
@@ -104,7 +103,6 @@ public class InventoryManager : MonoBehaviour
         if (registeredCollectables.ContainsKey(itemName))
         {
             registeredCollectables[itemName].Remove(collectable);
-            Debug.Log($"Unregistered {itemName} - Remaining instances: {registeredCollectables[itemName].Count}");
 
             // Clean up empty lists
             if (registeredCollectables[itemName].Count == 0)

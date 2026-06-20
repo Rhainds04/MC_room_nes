@@ -12,8 +12,6 @@ public class MenuController : MonoBehaviour
         if(PlayButton != null) PlayButton.onClick.AddListener(LoadGame);
         if (OptionsButton != null) OptionsButton.onClick.AddListener(OpenSettings);
         if (ExitButton != null) ExitButton.onClick.AddListener(ExitGame);
-
-
     }
 
     public void LoadGame()

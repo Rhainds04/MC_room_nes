@@ -1,0 +1,49 @@
+{
+  "tempName": "Jenny",
+  "characterName": "You",
+  "changeCharacterName": "elevatorScene",
+  "dialogues": [
+    {
+      "dialogueKey": "introScene",
+      "hasChoices": false,
+      "lines": [
+        "\"Dad,",
+        "Merry Christmas. I hope you're doing okay, wherever you are.\"",
+        "\"Mom says you have to work again tonight. It's okay, I understand.\"",
+        "\"But I really wished we could've been together, just this once.\"",
+        "\"We made a tree with Mom. It's a little crooked, but she says it looks nice anyway.\"",
+        "\"I saved you a piece of cake. It won't be there when you get back, but it's the thought that counts, right?\"",
+        "\"I hope you'll be here next year.\"",
+        "\"I love you, Dad. Merry Christmas.\""
+      ],
+      "choices": [
+        {
+          "playerLine": "null",
+          "npcLine": "null"
+        },
+        {
+          "playerLine": "null",
+          "npcLine": "null"
+        }
+      ]
+    },
+    {
+      "dialogueKey": "elevatorScene",
+      "hasChoices": false,
+      "lines": [
+        "A few seconds of peace before clocking in...",
+        "Something tells me tonight is going to drag on forever."
+      ],
+      "choices": [
+        {
+          "playerLine": "null",
+          "npcLine": "null"
+        },
+        {
+          "playerLine": "null",
+          "npcLine": "null"
+        }
+      ]
+    }
+  ]
+}

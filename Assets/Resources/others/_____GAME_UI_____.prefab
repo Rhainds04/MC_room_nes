@@ -577,6 +577,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   itemName: HandGun
   audioClip: {fileID: 0}
+  itemIcon: {fileID: 0}
 --- !u!1 &805438515507317844
 GameObject:
   m_ObjectHideFlags: 0
@@ -3332,8 +3333,8 @@ RectTransform:
   - {fileID: 4508091997856411925}
   - {fileID: 3995434508844693892}
   - {fileID: 9149425547202818862}
-  - {fileID: 5891335589240851118}
   - {fileID: 8256826681954007009}
+  - {fileID: 5891335589240851118}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}

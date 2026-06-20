@@ -9,7 +9,7 @@ public class ToggleObjectActivation : MonoBehaviour, IInteractable
     [SerializeField] private bool activate;
     [SerializeField] private float delay;
     [SerializeField] private bool deactivateToggleObject;
-    [SerializeField] private GameObject targetObject;
+    [SerializeField] private GameObject[] targetObject;
     [SerializeField] private AudioClip soundEffect;
     private AudioSource audioSource;
     [SerializeField] private Camera displayCamera;
@@ -19,7 +19,8 @@ public class ToggleObjectActivation : MonoBehaviour, IInteractable
 
 
     [Header("Activator Type")]
-    [SerializeField] private bool TriggerActivator;
+    [SerializeField] private bool TriggerExitActivator;
+    [SerializeField] private bool TriggerEnterActivator;
     [SerializeField] private bool OnAwakeActivator;
     [SerializeField] private bool OnInteractActivator;
 
@@ -64,7 +65,7 @@ public class ToggleObjectActivation : MonoBehaviour, IInteractable
 
     public string GetInteractionPrompt()
     {
-        return "attendance sheet";
+        return "";
     }
 
     private IEnumerator CameraToTarget(Camera targetCamera)
@@ -136,11 +137,17 @@ public class ToggleObjectActivation : MonoBehaviour, IInteractable
 
         if (activate)
         {
-            targetObject.SetActive(true);
+            foreach(GameObject target in targetObject)
+            {
+                target.SetActive(true);
+            }
         }
         else
         {
-            targetObject.SetActive(false);
+            foreach (GameObject target in targetObject)
+            {
+                target.SetActive(false);
+            }
         }
 
         if (soundEffect != null)
@@ -156,7 +163,14 @@ public class ToggleObjectActivation : MonoBehaviour, IInteractable
 
     private void OnTriggerExit(Collider other)
     {
-        if (TriggerActivator)
+        if (TriggerExitActivator)
+        {
+            StartCoroutine(SetObjectState());
+        }
+    }
+    private void OnTriggerEnter(Collider other)
+    {
+        if (TriggerEnterActivator)
         {
             StartCoroutine(SetObjectState());
         }
