@@ -51,7 +51,6 @@ public class DialoguesController : MonoBehaviour
     private bool isTyping = false;
     private bool dialogueActive = false;
     private Coroutine typingCoroutine;
-    private Interactable interactable;
 
     [Header("Sound settings")]
     [SerializeField] private AudioClip[] dialogueSounds;
@@ -71,7 +70,6 @@ public class DialoguesController : MonoBehaviour
         LoadDialogues();
         DialogueUI.Instance.dialoguePanel.SetActive(false);
         nextDialogue = startingDialogue;
-        interactable = GetComponent<Interactable>();
         audioSource = GetComponent<AudioSource>();
     }
 
@@ -113,7 +111,7 @@ public class DialoguesController : MonoBehaviour
 
         if (dialogue != null)
         {
-            interactable.canInteract = false;
+            Interactable.globalInteractionLocked = true;
             currentDialogue = dialogue.lines;
             hasChoices = dialogue.hasChoices;
             currentChoices = dialogue.choices;
@@ -273,7 +271,7 @@ public class DialoguesController : MonoBehaviour
 
         DialogueUI.Instance.OnChoiceClicked = null;
 
-        interactable.canInteract = true;
+        Interactable.globalInteractionLocked = false;
 
         OnDialogueEnded?.Invoke();
 

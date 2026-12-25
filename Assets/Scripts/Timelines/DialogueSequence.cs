@@ -69,7 +69,10 @@ public class DialogueSequence : MonoBehaviour
 
     private void OnTriggerEnter(Collider other)
     {
-        if(blackScreenActive) StartCoroutine(BlackScreenFade(false));//fade in
-        StartCoroutine(PLayDialogue(2f));
+        if (playOnTriggerEnter)
+        {
+            if (blackScreenActive) StartCoroutine(BlackScreenFade(false));//fade in
+            StartCoroutine(PLayDialogue(2f));
+        }
     }
 }

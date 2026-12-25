@@ -65,7 +65,7 @@ public class ToggleObjectActivation : MonoBehaviour, IInteractable
 
     public string GetInteractionPrompt()
     {
-        return "";
+        return null;
     }
 
     private IEnumerator CameraToTarget(Camera targetCamera)
@@ -158,7 +158,8 @@ public class ToggleObjectActivation : MonoBehaviour, IInteractable
 
         if (displayCamera != null) yield return StartCoroutine(CameraToTarget(playerCamera));
 
-        if (deactivateToggleObject) gameObject.SetActive(false);
+        Debug.Log(deactivateToggleObject);
+        if (deactivateToggleObject) gameObject.GetComponent<Collider>().enabled = false;
     }
 
     private void OnTriggerExit(Collider other)

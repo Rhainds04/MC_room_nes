@@ -9,6 +9,8 @@ public class Interactable : MonoBehaviour
 
     public UnityEvent onInteract;
 
+    public static bool globalInteractionLocked = false;
+
     // Reference to the specific interactable component
     private IInteractable interactableComponent;
 
@@ -33,6 +35,7 @@ public class Interactable : MonoBehaviour
     public string GetPrompt()
     {
         string text = "";
+        if (globalInteractionLocked) return text;
         if (interactableComponent != null)
         {
             text = interactableComponent.GetInteractionPrompt();
