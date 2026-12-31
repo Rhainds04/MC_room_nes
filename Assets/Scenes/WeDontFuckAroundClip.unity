@@ -1253,7 +1253,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6741966573329190107, guid: 422e863eb21b085428c07bff9c0312d2, type: 3}
       propertyPath: m_IsActive
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 8030463653115539831, guid: 422e863eb21b085428c07bff9c0312d2, type: 3}
       propertyPath: crossair
@@ -6366,7 +6366,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 9170107555374823401, guid: 8a9e5a1d20a196242b57ef5bcc3779cd, type: 3}
       propertyPath: m_IsActive
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
